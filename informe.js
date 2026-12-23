@@ -25,6 +25,7 @@ const INFORME=`<p>María Pilar Caridad Igelmo era hija de José María Caridad C
 <h2 id="i10">José María de Rus Aranda</h2>
 <p>Nació en Rus en 1857. Era hijo de Ginés de Rus Ruiz y Quiteria Aranda Poyatos. En ${lk('2','el padrón de 1881')} tiene 23 años, es sacerdote y vive con sus padres en la calle del Pontón, 29. ${lk('3','En el 61')} vivía Tremedal, la madre de Adelaida. ${lk('9','En 1896')} seguía en Linares con su madre. Murió en 1923. Su hermano ${lk('7','Ildefonso')} tuvo al menos nueve hijos.</p>
 <p>Fue el padre de José María Caridad Corral. Él y Adelaida nunca vivieron juntos, y en la familia quedó como un secreto. El niño llevó los dos apellidos de la madre. La familia recuerda que fue por una cuestión de herencia, y encaja con la ley de entonces: el <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-1889-4763" target="_blank" rel="noopener">artículo 980 del Código Civil de 1889</a> obligaba a la viuda que reconocía a un hijo natural a reservar para los hijos del matrimonio lo que había recibido del marido.</p>
+<p>Con el hijo sí hubo trato. En febrero de 1918 se retrató en Madrid con su nieto José María, de ocho meses. La foto lleva escrito «El ayer y el mañana», y está firmada: «José M.ª de Rus».</p>
 <h2 id="i4">José María Caridad Corral, el ingeniero</h2>
 <p>Nació en ${lk('4','La Guardia, el 13 de junio de 1892')}. Se casó con Petra Igelmo en 1916 o 1917 y tuvieron ocho hijos.</p>
 <div class="tw"><table><tr><th>Año</th><th>Qué</th><th>Dónde</th></tr>
@@ -54,5 +55,5 @@ const INFORME=`<p>María Pilar Caridad Igelmo era hija de José María Caridad C
 <h2 id="i9">Fuentes</h2>
 <ul><li><b>Documentos:</b> padrones y bodas de Linares, protocolos notariales de Jaén, la Gaceta y el BOE, prensa de la época y expedientes de PARES. Llevan su enlace.</li>
 <li><b>Árbol de Geneanet:</b> los Caridad anteriores a Alonso Caridad Banegas (1769) salen de ${lk('L','un árbol hecho con los libros de la parroquia')} de Linares.</li>
-<li><b>Memoria de la familia:</b> que José María de Rus era el padre lo confirma la familia. No consta en ningún documento oficial. También vienen de la familia las fechas sin enlace.</li></ul>
+<li><b>Memoria de la familia:</b> que José María de Rus era el padre lo confirma la familia, que también lo reconoce en la foto de 1918. No consta en ningún documento oficial. También vienen de la familia las fechas sin enlace.</li></ul>
 <p>Un (?) indica una fecha o un nombre que no es seguro. De las personas que pueden estar vivas solo aparecen el nombre y el parentesco.</p>`;

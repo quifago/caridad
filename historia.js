@@ -24,7 +24,8 @@ const HIST=[
 'El nombre se conservó en una nota a mano, «José M.ª de Rus», al pie de una lista de parientes.[[lis]]',
 'La familia recuerda también el porqué del apellido: no le pusieron el del padre por una cuestión de herencia. El Código Civil de entonces castigaba a la viuda que reconocía a un hijo nacido después. Lo que había heredado del marido tenía que guardarlo para los hijos del matrimonio.',
 {f:'lis',crop:[0,.8,.75,.2],c:'El nombre del cura, a mano, en una lista de la familia'},
-'El cura siguió en Linares con su madre al menos hasta 1896. Murió en 1923.']},
+'El cura siguió en Linares con su madre al menos hasta 1896. En febrero de 1918, con unos 60 años, se retrató en Madrid con su nieto José María, de ocho meses. La foto se titula «El ayer y el mañana», y la firma él.[[f18]] Murió en 1923.',
+{f:'f18',crop:[.2,.062,.56,.59],c:'José María de Rus con su nieto José María. Madrid, 1918'}]},
 {k:'Villota del Duque · 1886',t:'La casa del herrero',b:[
 'El otro lado de la familia viene del norte de Palencia. Bernardino Igelmo y Jacoba Sarmiento murieron en Villota del Duque, él en 1886 y ella en 1891. Hoy el pueblo tiene unos 40 habitantes.',
 'Su hijo Pedro fue el herrero.[[her]] Se casó primero con Jacinta Herrero, de la que nacieron José, Valentín, Petra y María Nieves. Jacinta murió pronto, y a Petra la criaron su tía Bernarda y el marido, Carlos March, empleado de Hacienda.[[lis]] Luego Pedro se casó con Maura Barón-Rojo y tuvo al menos otros cuatro.',

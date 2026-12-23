@@ -75,7 +75,7 @@ const GENTE=`efv||Enrique Fagoaga Cánovas|Enrique F. Cánovas||1924|María Pila
 mpc|cas|María Pilar Caridad Igelmo|M.ª Pilar Caridad|1924–2016|1924|Enrique Fagoaga Cánovas|La abuela. Nació el 26 de septiembre de 1924, cuando su padre medía fincas para el catastro en Castellón. Fue la quinta de ocho hermanos, y gemela de María Luisa.|me|jcc|pih
 jcc|lag|José María Caridad Corral|José M.ª Caridad Corral|1892–1957|1892|Petra Igelmo Herrero|Ingeniero agrónomo. Nació en La Guardia, en Jaén, el 13 de junio de 1892. Trabajó en Murcia, Castellón, Soria, Teruel y Albacete, y tuvo ocho hijos. En 1930 publicó una carta contra el partido de la dictadura. En 1938 la República lo expulsó del cuerpo y en 1939 volvía a ser jefe en Teruel. Murió en Valencia el 21 de mayo de 1957. Sus dos apellidos, Caridad y Corral, son los de su madre. Es lo que se hacía cuando no constaba el padre, que era el sacerdote José María de Rus. La familia recuerda que no le pusieron el suyo por una cuestión de herencia.|mÑc4envrsfqQUM|jmc?|adc
 pih|vdu|Petra Igelmo Herrero|Petra Igelmo|1890–1968|1890|José María Caridad Corral|Nació en Villota del Duque el 27 de junio de 1890 (?). En abril de 1916 el párroco del pueblo pidió su mano para un estudiante de ingeniero. Tuvo ocho hijos en cuatro ciudades. Su madre murió siendo ella pequeña, y se crió con su tía Bernarda y el marido de esta, Carlos March. Murió el 31 de diciembre de 1968.|mÑUen|pis|jhg
-jmc|rus|José María de Rus Aranda|José M.ª de Rus|1857–1923|1857||Sacerdote, y padre de José María Caridad Corral. Él y Adela nunca vivieron juntos, y en la familia quedó como un secreto. Había nacido en Rus y llegó a Linares de niño. Hacia 1877 lo llamaron para soldado, y fue su padre quien se presentó por él. En 1881 ya era sacerdote y vivía con sus padres en la calle del Pontón. En 1896 seguía en Linares con su madre. Murió el 21 de agosto de 1923.|m29tÑó|gic|qui
+jmc|rus|José María de Rus Aranda|José M.ª de Rus|1857–1923|1857||Sacerdote, y padre de José María Caridad Corral. Él y Adela nunca vivieron juntos, y en la familia quedó como un secreto. Había nacido en Rus y llegó a Linares de niño. Hacia 1877 lo llamaron para soldado, y fue su padre quien se presentó por él. En 1881 ya era sacerdote y vivía con sus padres en la calle del Pontón. En 1896 seguía en Linares con su madre. En febrero de 1918 se hizo una foto en Madrid con su nieto José María, que tenía ocho meses. Murió el 21 de agosto de 1923.|m29tÑó|gic|qui
 adc|mad|Adelaida Caridad Corral|Adela Caridad Corral|hacia 1857–1913|1857|Francisco Bautista Arista|La madre de José María. En casa la llamaban Adela. Por ella nos llega el apellido Caridad. Nació en Madrid hacia 1857. Tenía unos cinco años cuando murió su padre, un propietario de Linares que la nombra en su testamento y le deja 10.000 reales más que a sus hermanos. Se casó con un médico, Francisco Bautista, y vivieron en la calle Baeza, 16. Tuvo cuatro hijos con él y enviudó antes de los 32 años. En el padrón de 1891–1893 es viuda y propietaria. Después tuvo a José María, que nació en La Guardia en 1892. En 1905 el juzgado de Jaén la busca porque le habían hecho una estafa. Murió el 8 de mayo de 1913 (?).|má1356ta|ant|tre
 pis||Pedro Igelmo Sarmiento|Pedro Igelmo|hacia 1860–hacia 1916|1860|1.ª Jacinta Herrero González. 2.ª Maura Barón-Rojo|Herrero en Villota del Duque. Sale en la lista de los que pagaban por ese oficio. Nació hacia 1860. Se casó dos veces y tuvo al menos ocho hijos. Murió entre 1915 y 1917.|mPgE|big|jsm
 jhg|vdu|Jacinta Herrero González|Jacinta Herrero|sin fechas|1855|Pedro Igelmo Sarmiento|Primera mujer de Pedro. Madre de José, Valentín, Petra y María Nieves. Murió cuando Petra era pequeña, después de nacer Nieves.|mÑ|thx|vgf
@@ -280,6 +280,7 @@ tre|1881|29 oct 1881|Vive en la calle del Pontón, 61|lin||a81
 bau|1853|6 mar 1853|Nace|lin|En la calle Baeza.|
 bau|1881|10 oct 1881|Doctor en Medicina|lin||b81
 ild|1896|1896|Está en el padrón con seis hijos|lin||
+jmc|1918|22 feb 1918|Se retrata con su nieto|mad|La foto se titula «El ayer y el mañana». La firma él.|f18
 jmc|1923|21 ago 1923|Muere|lin||
 adc|1913|8 may 1913 (?)|Muere|||
 big|1886|Marzo de 1886|Muere|vdu||
@@ -302,6 +303,7 @@ ada|1880|15 mar 1880 (?)|Nace|lin||b81
 ada|1971|3 jul 1971 (?)|Muere|||
 fra|1933|13 sep 1933|Muere|||
 jm3|1917|5 jun 1917 (?)|Nace|mad||un7
+jm3|1918|22 feb 1918|Foto con su abuelo|mad|Tenía ocho meses.|f18
 jm3|1956|29 dic 1956|Profesor en la Escuela de Peritos Agrícolas|sev|De la asignatura de análisis agrícola.|
 jm3|1957|11 may 1957|Premio nacional de investigación agraria|sev|Por un estudio de once años sobre cómo arde el tabaco.|pre
 jm3|1977|24 jul 1977 (?)|Muere|||
