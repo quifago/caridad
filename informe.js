@@ -23,7 +23,24 @@ const INFORME=`<p>María Pilar Caridad Igelmo era hija de José María Caridad C
 <p>Nació en Madrid hacia 1857 y se crió en Linares. Se casó con el médico ${lk('1','Francisco José Bautista Arista')} y vivieron en la calle Baeza, 16. Tuvieron cuatro hijos: Jerónimo, Adelaida, Josefa y Francisco Bautista Caridad. Él murió ${lk('5','hacia 1887')}. En el padrón de 1891–1893 ella es ${lk('6','viuda y propietaria')}.</p>
 <p>Su quinto hijo, José María, nació en La Guardia en 1892. En 1905 ${lk('a','el juzgado de Jaén la llamó a declarar')} porque le habían hecho una estafa. Murió en 1913. En 1937 la República expropió ${lk('d','unas fincas en Linares')} que seguían a su nombre.</p>
 <h2 id="i10">José María de Rus Aranda</h2>
-<p>Nació en Rus en 1857. Era hijo de Ginés de Rus Ruiz y Quiteria Aranda Poyatos. En ${lk('2','el padrón de 1881')} tiene 23 años, es sacerdote y vive con sus padres en la calle del Pontón, 29. ${lk('3','En el 61')} vivía Tremedal, la madre de Adelaida. ${lk('9','En 1896')} seguía en Linares con su madre. Murió en 1923. Su hermano ${lk('7','Ildefonso')} tuvo al menos nueve hijos.</p>
+<p>Nació en Rus en 1857. Era hijo de Ginés de Rus Ruiz, jornalero, y de Quiteria Aranda Poyatos. La familia se fue a Linares hacia 1858, cuando él tenía un año. No consta el motivo, pero Linares crecía entonces ${lk('ã','con la gente del campo que iba a las minas')}.</p>
+<div class="tw"><table><tr><th>Año</th><th>Qué</th><th>Dónde</th></tr>
+<tr><td>1880–1881</td><td>${lk('N','Estudiante, con sus padres y su hermano')}</td><td>Linares</td></tr>
+<tr><td>Oct. 1881</td><td>${lk('2','Ya es sacerdote, en la calle del Pontón, 29')}</td><td>Linares</td></tr>
+<tr><td>1882</td><td>${lk('ì','Predica la Cuaresma en San Francisco')}</td><td>Linares</td></tr>
+<tr><td>1883</td><td>${lk('ù','Da las misiones')} y ${lk('â','habla en el Ateneo')}</td><td>Linares</td></tr>
+<tr><td>1884</td><td>${lk('ê','Sermón en la reapertura de San Buenaventura')}</td><td>Baeza</td></tr>
+<tr><td>1886</td><td>${lk('î','Sermón de Santa Clara')}</td><td>Baeza</td></tr>
+<tr><td>1889–1891</td><td>${lk('T','Con su madre viuda en la calle Rentero, 2')}</td><td>Linares</td></tr>
+<tr><td>1896</td><td>${lk('9','Con su madre')}</td><td>Linares</td></tr>
+<tr><td>1897</td><td>${lk('ë','Nombrado capellán de un barco de la Compañía Trasatlántica')}, muy probablemente él</td><td></td></tr>
+<tr><td>1904–1905</td><td>${lk('ï','Predica en Santa Bárbara')}, ${lk('ö','también el Jueves Santo')}</td><td>Madrid</td></tr>
+<tr><td>1906</td><td>${lk('ü','Sermón en la parroquia de la Concepción')}</td><td>Madrid</td></tr>
+<tr><td>1911</td><td>${lk('õ','Predica en los Santos Justo y Pastor')}</td><td>Madrid</td></tr>
+<tr><td>1918</td><td>Se retrata con su nieto</td><td>Madrid</td></tr>
+<tr><td>1923</td><td>Muere el 21 de agosto</td><td>Linares</td></tr></table></div>
+<p>Escribía en los periódicos. En 1882 ${lk('ò','La Fe publicó una carta suya')} a favor de los carlistas que ponían la Iglesia por delante del rey, y en 1887 ${lk('ô','El Motín se burló de él')} por un artículo contra El Linares. En 1889 un José Rus Aranda, muy probablemente él, era ${lk('û','vocal del comité conservador de Linares')}.</p>
+<p>${lk('3','En el 61 de la calle del Pontón')} vivía Tremedal, la madre de Adelaida. El hermano de José María, ${lk('7','Ildefonso')}, tuvo al menos nueve hijos, y ${lk('è','en 1918 seguía en Linares')}.</p>
 <p>Fue el padre de José María Caridad Corral. Él y Adelaida nunca vivieron juntos, y en la familia quedó como un secreto. El niño llevó los dos apellidos de la madre. La familia recuerda que fue por una cuestión de herencia, y encaja con la ley de entonces: el <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-1889-4763" target="_blank" rel="noopener">artículo 980 del Código Civil de 1889</a> obligaba a la viuda que reconocía a un hijo natural a reservar para los hijos del matrimonio lo que había recibido del marido.</p>
 <p>Con el hijo sí hubo trato. En febrero de 1918 se retrató en Madrid con su nieto José María, de ocho meses. La foto lleva escrito «El ayer y el mañana», y está firmada: «José M.ª de Rus».</p>
 <h2 id="i4">José María Caridad Corral, el ingeniero</h2>

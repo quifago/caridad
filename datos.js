@@ -64,23 +64,45 @@ Y:['El Cotanillo, tabernas y mesones de Baños de la Encina','https://elcotanill
 ñ:['Cementerios de Madrid, entierro de Valentín Igelmo Herrero, 10 de diciembre de 1953. FamilySearch','https://www.familysearch.org/ark:/61903/1:1:X42D-6181'],
 L:['Geneanet, árbol de Santiago Rodríguez Peralto, los Caridad de Linares',GN+'sarope?lang=es&n=caridad+banegas&p=alonso&type=fiche'],
 K:['Geneanet, árbol de Santiago Rodríguez Peralto, los Bautista de Linares',GN+'sarope?lang=es&n=bautista+lopez&p=jeronimo&type=fiche'],
+N:['Padrón de Linares, 1880–1881, casa de Ginés de Rus. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33SQ-GPXQ-95B'],
+T:['Padrón de Linares, 1889–1891, calle Rentero 2. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33S7-9PXH-236'],
+à:['Padrón de Linares, 1898–1900, Quiteria Aranda. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33SQ-GPXM-VZC'],
+è:['Padrón de Linares, 1918–1919, calle Menéndez Pelayo 10. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33S7-9PXS-9N4G'],
+å:['Padrón de Linares, 1915–1917, Francisca de Rus y Ramón Hervás. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33SQ-GPXM-5LF'],
+æ:['Padrón de Linares, 1915–1917, Quiteria de Rus y Francisco Palacios. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33S7-9PXM-GCY'],
+ø:['Padrón de Linares, 1917, Ginés de Rus. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33SQ-GPXQ-9LVW'],
+ì:['La Fe, Madrid, 5 de abril de 1882, p. 3',HD+'55a91e29-5e65-4ddf-bcf1-0d9c1076b9da&page=3'],
+ò:['La Fe, Madrid, 16 de noviembre de 1882, p. 1',HD+'cad95a92-0896-45b9-8f1a-e20a5d171c79&page=1'],
+ù:['La Fe, Madrid, 2 de marzo de 1883, p. 2',HD+'669c2e2e-e2de-46a0-b669-485e516fc988&page=2'],
+â:['La Fe, Madrid, 8 de agosto de 1883, p. 3',HD+'f4cbd19f-4538-46d9-8308-f343ae2774f9&page=3'],
+ê:['La Fe, Madrid, 23 de julio de 1884, p. 1',HD+'d38cd9bd-bb03-4a6b-9187-a55bf4366fc8&page=1'],
+î:['La Fe, Madrid, 16 de agosto de 1886, p. 3',HD+'52866e47-927f-4b08-af48-a99d84712871&page=3'],
+ô:['El Motín, Madrid, 20 de marzo de 1887, p. 3',HD+'a9de8508-ec6d-4521-9875-9c833329fe13&page=3'],
+ä:['El Norte andaluz, Jaén, 20 de abril de 1889, p. 3',HD+'e008e787-690b-49bc-8381-be8d95c6c67c&page=3'],
+û:['El Estandarte, Madrid, 30 de abril de 1889, p. 2',HD+'7cb3904d-ead9-4fec-b31f-158751bd436b&page=2'],
+ë:['La Lealtad, Madrid, 19 de febrero de 1897, p. 3',HD+'0b5ca152-339d-49df-a6b0-b0c00f2e9436&page=3'],
+ï:['El Siglo Futuro, Madrid, 5 de noviembre de 1904, p. 4',HD+'e890e503-a86d-4623-b9e5-8fd68f00e0a1&page=4'],
+ö:['La Época, Madrid, 19 de abril de 1905, p. 4',HD+'0ab57e10-01b1-4b09-aecd-4918408df079&page=4'],
+ü:['El Imparcial, Madrid, 9 de septiembre de 1906, p. 3',HD+'09ef687e-4535-4bb5-915f-e199282f1f8a&page=3'],
+õ:['El Mundo, Madrid, 29 de enero de 1911, p. 4',HD+'b648bfcf-d8aa-4443-a8c7-e888f38a3a6a&page=4'],
+ã:['Universidad de Jaén, la sociedad urbana de Linares, 1880–1945','https://rujapre.ujaen.es/items/43e655fc-693b-4ffe-a821-abd4b8ff82e4'],
 O:['La Correspondencia de España, 11 de julio de 1911, p. 4',BV+'7131024&idImagen=70635218'],
 Z:['PARES, expediente escolar de Carlos Igelmo Acero, 1924',PA+'12845761'],
 I:['Instituto Nacional de Estadística, apellidos','https://www.ine.es/widgets/nombApell/index.shtml'],
 W:['Hispanopedia, Villota del Duque','https://es.hispanopedia.com/wiki/Villota_del_Duque']};
-const PL={ant:['Antequera','Málaga',37.019,-4.561],lin:['Linares','Jaén',38.095,-3.636],rus:['Rus','Jaén',38.047,-3.385],peg:['Pegalajar','Jaén',37.741,-3.648],ban:['Baños de la Encina','Jaén',38.172,-3.776],lag:['La Guardia de Jaén','Jaén',37.741,-3.692],jae:['Jaén','Andalucía',37.780,-3.785],mad:['Madrid','España',40.417,-3.704],mur:['Murcia','España',37.992,-1.131],cas:['Castellón de la Plana','Comunidad Valenciana',39.986,-.038],sor:['Soria','España',41.764,-2.465],ter:['Teruel','Aragón',40.344,-1.107],alb:['Albacete','España',38.995,-1.856],val:['Valencia','Comunidad Valenciana',39.470,-.376],zar:['Zaragoza','Aragón',41.649,-.889],cue:['Cuenca','España',40.070,-2.137],vdu:['Villota del Duque','Palencia',42.491,-4.603],goz:['Gozón de Ucieza','Palencia',42.462,-4.625],its:['Itero Seco','Palencia',42.465,-4.575],pal:['Palencia','España',42.010,-4.530],vld:['Olmedo','Valladolid',41.290,-4.684],bue:['Buenos Aires','Argentina',-34.604,-58.382],lue:['Luey','Val de San Vicente, Cantabria',43.360,-4.450],sev:['Sevilla','España',37.389,-5.984]};
+const PL={ant:['Antequera','Málaga',37.019,-4.561],lin:['Linares','Jaén',38.095,-3.636],rus:['Rus','Jaén',38.047,-3.385],peg:['Pegalajar','Jaén',37.741,-3.648],ban:['Baños de la Encina','Jaén',38.172,-3.776],bae:['Baeza','Jaén',37.993,-3.471],lag:['La Guardia de Jaén','Jaén',37.741,-3.692],jae:['Jaén','Andalucía',37.780,-3.785],mad:['Madrid','España',40.417,-3.704],mur:['Murcia','España',37.992,-1.131],cas:['Castellón de la Plana','Comunidad Valenciana',39.986,-.038],sor:['Soria','España',41.764,-2.465],ter:['Teruel','Aragón',40.344,-1.107],alb:['Albacete','España',38.995,-1.856],val:['Valencia','Comunidad Valenciana',39.470,-.376],zar:['Zaragoza','Aragón',41.649,-.889],cue:['Cuenca','España',40.070,-2.137],vdu:['Villota del Duque','Palencia',42.491,-4.603],goz:['Gozón de Ucieza','Palencia',42.462,-4.625],its:['Itero Seco','Palencia',42.465,-4.575],pal:['Palencia','España',42.010,-4.530],vld:['Olmedo','Valladolid',41.290,-4.684],bue:['Buenos Aires','Argentina',-34.604,-58.382],lue:['Luey','Val de San Vicente, Cantabria',43.360,-4.450],sev:['Sevilla','España',37.389,-5.984]};
 const P={},ANC={},PB={},PD={},FACT=[];
 // id|lugar de nacimiento|nombre|corto|años|orden|pareja|nota|fuentes|padre|madre   (? = enlace sin documento)
 const GENTE=`efv||Enrique Fagoaga Cánovas|Enrique F. Cánovas||1924|María Pilar Caridad Igelmo|Médico anestesista en Valencia. La esquela de su suegro, en 1957, lo nombra entre los yernos. Sus antepasados están en el otro archivo de la familia.|me||
 mpc|cas|María Pilar Caridad Igelmo|M.ª Pilar Caridad|1924–2016|1924|Enrique Fagoaga Cánovas|La abuela. Nació el 26 de septiembre de 1924, cuando su padre medía fincas para el catastro en Castellón. Fue la quinta de ocho hermanos, y gemela de María Luisa.|me|jcc|pih
 jcc|lag|José María Caridad Corral|José M.ª Caridad Corral|1892–1957|1892|Petra Igelmo Herrero|Ingeniero agrónomo. Nació en La Guardia, en Jaén, el 13 de junio de 1892. Trabajó en Murcia, Castellón, Soria, Teruel y Albacete, y tuvo ocho hijos. En 1930 publicó una carta contra el partido de la dictadura. En 1938 la República lo expulsó del cuerpo y en 1939 volvía a ser jefe en Teruel. Murió en Valencia el 21 de mayo de 1957. Sus dos apellidos, Caridad y Corral, son los de su madre. Es lo que se hacía cuando no constaba el padre, que era el sacerdote José María de Rus. La familia recuerda que no le pusieron el suyo por una cuestión de herencia.|mÑc4envrsfqQUM|jmc?|adc
 pih|vdu|Petra Igelmo Herrero|Petra Igelmo|1890–1968|1890|José María Caridad Corral|Nació en Villota del Duque el 27 de junio de 1890 (?). En abril de 1916 el párroco del pueblo pidió su mano para un estudiante de ingeniero. Tuvo ocho hijos en cuatro ciudades. Su madre murió siendo ella pequeña, y se crió con su tía Bernarda y el marido de esta, Carlos March. Murió el 31 de diciembre de 1968.|mÑUen|pis|jhg
-jmc|rus|José María de Rus Aranda|José M.ª de Rus|1857–1923|1857||Sacerdote, y padre de José María Caridad Corral. Él y Adela nunca vivieron juntos, y en la familia quedó como un secreto. Había nacido en Rus y llegó a Linares de niño. Hacia 1877 lo llamaron para soldado, y fue su padre quien se presentó por él. En 1881 ya era sacerdote y vivía con sus padres en la calle del Pontón. En 1896 seguía en Linares con su madre. En febrero de 1918 se hizo una foto en Madrid con su nieto José María, que tenía ocho meses. Murió el 21 de agosto de 1923.|m29tÑó|gic|qui
+jmc|rus|José María de Rus Aranda|José M.ª de Rus|1857–1923|1857||Sacerdote, y padre de José María Caridad Corral. Él y Adela nunca vivieron juntos, y en la familia quedó como un secreto. Nació en Rus, hijo de un jornalero, y llegó a Linares con un año. Tenía 23 cuando ya era sacerdote. Fue un predicador conocido: llenaba San Francisco, en Linares, y lo llamaban de Baeza. En 1897 lo nombraron, muy probablemente a él, capellán de un barco de la Compañía Trasatlántica. Entre 1904 y 1911 predicaba en iglesias de Madrid. En febrero de 1918 se hizo allí una foto con su nieto José María, que tenía ocho meses. Murió el 21 de agosto de 1923.|m2N9TtÑóìòùâêîôäûëïöüõ|gic|qui
 adc|mad|Adelaida Caridad Corral|Adela Caridad Corral|hacia 1857–1913|1857|Francisco Bautista Arista|La madre de José María. En casa la llamaban Adela. Por ella nos llega el apellido Caridad. Nació en Madrid hacia 1857. Tenía unos cinco años cuando murió su padre, un propietario de Linares que la nombra en su testamento y le deja 10.000 reales más que a sus hermanos. Se casó con un médico, Francisco Bautista, y vivieron en la calle Baeza, 16. Tuvo cuatro hijos con él y enviudó antes de los 32 años. En el padrón de 1891–1893 es viuda y propietaria. Después tuvo a José María, que nació en La Guardia en 1892. En 1905 el juzgado de Jaén la busca porque le habían hecho una estafa. Murió el 8 de mayo de 1913 (?).|má1356ta|ant|tre
 pis||Pedro Igelmo Sarmiento|Pedro Igelmo|hacia 1860–hacia 1916|1860|1.ª Jacinta Herrero González. 2.ª Maura Barón-Rojo|Herrero en Villota del Duque. Sale en la lista de los que pagaban por ese oficio. Nació hacia 1860. Se casó dos veces y tuvo al menos ocho hijos. Murió entre 1915 y 1917.|mPgE|big|jsm
 jhg|vdu|Jacinta Herrero González|Jacinta Herrero|sin fechas|1855|Pedro Igelmo Sarmiento|Primera mujer de Pedro. Madre de José, Valentín, Petra y María Nieves. Murió cuando Petra era pequeña, después de nacer Nieves.|mÑ|thx|vgf
-gic|rus|Ginés de Rus Ruiz|Ginés de Rus|hacia 1821–hacia 1888|1821|Quiteria Aranda Poyatos|Natural de Rus. Llegó a Linares hacia 1858. En 1885 el padrón lo da como industrial, que entonces quería decir que tenía un negocio. En 1889 su mujer ya es viuda. Rus era el pueblo y también el apellido.|m2||
-qui|rus|Quiteria Aranda Poyatos|Quiteria Aranda|hacia 1828–después de 1896|1828|Ginés de Rus Ruiz|Natural de Rus. De viuda vivió con su hijo sacerdote. En 1896 seguían juntos, en Linares.|m29||
+gic|rus|Ginés de Rus Ruiz|Ginés de Rus|hacia 1821–hacia 1888|1821|Quiteria Aranda Poyatos|Natural de Rus, que era el pueblo y también el apellido. Llegó a Linares hacia 1858 con su mujer y dos niños pequeños. En 1880 era jornalero y tenía una caballería, un mulo o un burro. En 1885 el padrón lo da como industrial, que entonces quería decir que tenía un negocio. Hacia 1889 su mujer ya es viuda.|m2N||
+qui|rus|Quiteria Aranda Poyatos|Quiteria Aranda|hacia 1828–después de 1898|1828|Ginés de Rus Ruiz|Natural de Rus. De viuda vivió con su hijo sacerdote, primero en la calle Rentero. En 1896 seguían juntos, en Linares. En el padrón de 1898–1900 tiene 70 años y vive sola.|m2N9Tà||
 ant|lin|Antonio Caridad Belinchón|Antonio Caridad|1798–1862|1798|1.ª María de la Cruz Velasco Lanuza. 2.ª Tremedal Corral Pugnaire|Propietario de Linares, con olivares y media posada en la calle de los Mesones. Nació el 25 de octubre de 1798. Se casó dos veces. La primera mujer, María de la Cruz Velasco, murió en 1853 sin hijos. En 1854, con 55 años, se casó con Tremedal Corral, que tenía unos 18, y tuvieron tres hijos. Hizo testamento en Jaén, enfermo, el 20 de agosto de 1862, y murió en la madrugada del 10 de septiembre. Ese testamento da los nombres de sus padres y de sus hijos, y une a la familia con los Caridad de Linares. Es muy probable que sea el don Antonio Caridad que reclamó una mina en 1839.|máéLA|l15|l20
 man||Manuel Caridad Corral|Manuel|n. hacia 1860|1860||El hermano pequeño de Adela. Solo se le conoce por el testamento de su padre, que en 1862 dice que es un niño. En 1881 ya no está en casa de su madre. Pudo morir pequeño.|á|ant|tre
 mco|ant|Manuel José del Corral|Manuel J. del Corral|sin fechas|1805|María Trinidad Pugnaire|Comerciante. Su nieta Manuela, nacida en 1870, lo hace natural de Antequera, en Málaga. El acta de boda de su hija, en 1863, ponía Jaén.|éí||
@@ -102,10 +124,10 @@ fra|lin|Francisco Bautista Caridad|Francisco|1887–1933|1887|María Pepa, que m
 eug||Eugenia|Eugenia||1920|||mÑ||jof
 mce||María Carmen|M.ª Carmen||1950|||Ñ||eug
 vis||Vicente Sansano|Vicente Sansano||1920||Probablemente, yerno de Francisco.|m|fra|
-ild|rus|Ildefonso de Rus Aranda|Ildefonso|n. hacia 1856|1856|Francisca Aranda Tirado|Hermano del sacerdote. Nació en Rus y vivió en Linares, donde era jornalero. A veces lo apuntan como Alonso, que es el mismo nombre. Tuvo al menos nueve hijos: Ginés, Quiteria, Francisca, Encarnación, Josefa, Alonso, Concha, Carmen y Ana.|m7|gic|qui
-gi2|lin|Ginés de Rus Aranda|Ginés|n. hacia 1882|1882|||m7|ild|
-qu2|lin|Quiteria de Rus Aranda|Quiteria|n. hacia 1884|1884|||m7|ild|
-fr2|lin|Francisca de Rus Aranda|Francisca|n. hacia 1891|1891|||m7|ild|
+ild|rus|Ildefonso de Rus Aranda|Ildefonso|n. hacia 1856|1856|Francisca Aranda Tirado|Hermano del sacerdote, un par de años mayor. Nació en Rus y vivió en Linares, donde era jornalero. En 1918 era empleado y vivía en la calle Menéndez Pelayo, 10. A veces lo apuntan como Alonso, que es el mismo nombre. Tuvo al menos nueve hijos: Ginés, Quiteria, Francisca, Encarnación, Josefa, Alonso, Concha, Carmen y Ana.|m7Nè|gic|qui
+gi2|lin|Ginés de Rus Aranda|Ginés|n. hacia 1882|1882||En 1917 estaba casado y tenía varios hijos.|m7ø|ild|
+qu2|lin|Quiteria de Rus Aranda|Quiteria|n. hacia 1884|1884|Francisco Palacios||m7æ|ild|
+fr2|lin|Francisca de Rus Aranda|Francisca|n. hacia 1891|1891|Ramón Hervás||m7å|ild|
 al2|lin|Alonso de Rus Aranda|Alonso|n. hacia 1898|1898|||m|ild|
 jo2|lin|Josefa de Rus Aranda|Josefa|n. hacia 1896|1896|||m|ild|
 en2|lin|Encarnación de Rus Aranda|Encarnación|n. hacia 1894|1894|||m7|ild|
@@ -262,6 +284,27 @@ pih|1968|31 dic 1968|Muere|val||
 mpc|1924|26 sep 1924|Nace|cas|Con su hermana gemela, María Luisa.|
 mpc|2016|2016|Muere|||
 jmc|1857|1857|Nace|rus||
+gic|1858|Hacia 1858|Se va de Rus a Linares|lin|Con Quiteria y dos niños pequeños, Ildefonso y José María.|pn8
+gic|1880|1880–1881|Jornalero, con una caballería|lin|Llevaba 22 años en Linares.|pn8
+gic|1885|1885|El padrón lo da como industrial|lin||
+qui|1890|1889–1891|Viuda, en la calle Rentero, 2|lin|Con su hijo sacerdote.|pr9
+qui|1898|1898–1900|Vive sola|lin|Tiene 70 años.|
+ild|1918|1918–1919|Empleado, en Menéndez Pelayo, 10|lin||
+jmc|1858|Hacia 1858|Llega a Linares con un año|lin||pn8
+jmc|1880|1880–1881|Estudiante|lin||pn8
+jmc|1882|Cuaresma de 1882|Predica en San Francisco|lin|Sin cobrar.|
+jmc|1882|10 nov 1882|Escribe al periódico La Fe|lin||lf8
+jmc|1883|Febrero de 1883|No cabe la gente en San Francisco|lin|Las misiones estaban a su cargo.|fe8
+jmc|1883|Verano de 1883|Habla en el Ateneo|lin|Reta a los presentes a contradecirle, y nadie responde.|fe8
+jmc|1884|14 jul 1884|Predica en San Buenaventura|bae|Acababan de reabrir la iglesia, tras 49 años.|ba4
+jmc|1886|12 ago 1886|Predica el día de Santa Clara|bae|En el convento de San Antonio.|
+jmc|1887|Marzo de 1887|El Motín se mete con él|lin||mo8
+jmc|1889|Abril de 1889|En el comité conservador, muy probablemente él|lin||co8
+jmc|1890|1889–1891|Vive con su madre en la calle Rentero, 2|lin||pr9
+jmc|1897|19 feb 1897|Capellán de un barco de la Trasatlántica, muy probablemente él||No se sabe en cuál.|tr9
+jmc|1904|6 nov 1904|Predica en Santa Bárbara|mad||
+jmc|1906|8 sep 1906|Predica en la fiesta de los de Sonseca|mad|En la parroquia de la Concepción.|im6
+jmc|1911|Enero de 1911|Predica en los Santos Justo y Pastor|mad||
 jmc|1881|29 oct 1881|Ya es sacerdote|lin|Vive con sus padres en la calle del Pontón.|r81
 adc|1881|10 oct 1881|Vive en la calle Baeza, 16|lin|Con su marido, médico, dos hijos y tres sirvientes.|b81
 adc|1887|Hacia 1887|Se queda viuda|lin||b86
