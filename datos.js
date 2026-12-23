@@ -98,7 +98,7 @@ bau|lin|Francisco José Bautista Arista|Francisco Bautista|1853–hacia 1887|185
 ada|lin|Adelaida Bautista Caridad|Adelaida|1880–1971 (?)|1880||La tita Lala. Nació en Linares el 15 de marzo de 1880 (?) y murió el 3 de julio de 1971 (?). En el padrón de 1881 tiene un año. Era hermana de José María solo por parte de madre. Se llamaba igual que su madre.|m16eÑ|bau|adc
 jer|lin|Jerónimo Bautista Caridad|Jerónimo|hacia 1878–hacia 1895|1878||El mayor. Se llamaba como su abuelo paterno. Tenía tres años en el padrón de 1881. La familia recuerda que murió a los 16, es decir, hacia 1895.|m16Ñ|bau|adc
 jof|lin|Josefa Bautista Caridad|Josefa|hacia 1884–1978 (?)|1884|Pedro Martos|La tita Pepa. Se llamaba como su abuela paterna. Murió en abril de 1978 (?). La esquela de José María, en 1957, la nombra como hermana, junto a Adelaida.|m56eÑ|bau|adc
-fra|lin|Francisco Bautista Caridad|Francisco|1887–1933|1887|M.ª Pera (?), que murió el 10 de marzo de 1940|El tito Paco, el pequeño de los Bautista. Nació por las fechas en que murió su padre. Murió el 13 de septiembre de 1933.|m6Ñ|bau|adc
+fra|lin|Francisco Bautista Caridad|Francisco|1887–1933|1887|María Pepa, que murió el 10 de marzo de 1940|El tito Paco, el pequeño de los Bautista. Nació por las fechas en que murió su padre. Murió el 13 de septiembre de 1933.|m6Ñ|bau|adc
 eug||Eugenia|Eugenia||1920|||mÑ||jof
 mce||María Carmen|M.ª Carmen||1950|||Ñ||eug
 vis||Vicente Sansano|Vicente Sansano||1920||Probablemente, yerno de Francisco.|m|fra|
@@ -136,10 +136,10 @@ ma5||Mercedes|Mercedes||1938|||m||mai
 ma6||Chari|Chari||1939|||m||mai
 jm3|mad|José María Caridad Igelmo|José M.ª|1917–1977|1917|M.ª Teresa Ocerín, que murió en Madrid el 31 de marzo de 1976 (?)|Nació en Madrid el 5 de junio de 1917 (?). Cuatro días después la prensa anunciaba que la mujer de José María Caridad y Corral había tenido un niño. Fue ingeniero agrónomo como su padre. Trabajó en el Servicio del Tabaco y dio clase en Sevilla. En mayo de 1957, el mes en que murió su padre, ganó con Enrique Alcaraz un premio nacional de investigación. Murió el 24 de julio de 1977 (?).|mVRSFe|jcc|pih
 an3|mur|Antonio Caridad Igelmo|Antonio|1918–1974|1918|Carmen Monforte (1920–2004)|Nació en Murcia el 1 de noviembre de 1918 (?) y murió en Valencia el 27 de diciembre de 1974 (?).|mÑe|jcc|pih
-ma3|cas|Manuel Caridad Igelmo|Manuel|1920–1987|1920|M.ª Teresa Moragón o Moregón|Nació en Castellón el 2 de enero de 1920 y murió en Zaragoza el 23 de julio de 1987 (?). Un Manuel Caridad Igelmo aprobó en 1956 el examen de habilitado de clases pasivas.|mÑXe|jcc|pih
-cr3||Carmen Caridad Igelmo|Carmen||1922|Martín Polo Marín (?), que murió en Valencia el 10 de marzo de 1970||m|jcc|pih
+ma3|cas|Manuel Caridad Igelmo|Manuel|1920–1987|1920|M.ª Teresa Moragón|Nació en Castellón el 2 de enero de 1920 y murió en Zaragoza el 23 de julio de 1987 (?). Un Manuel Caridad Igelmo aprobó en 1956 el examen de habilitado de clases pasivas.|mÑXe|jcc|pih
+cr3||Carmen Caridad Igelmo|Carmen||1922|Martín Polo Martín, que murió en Valencia el 10 de marzo de 1970||m|jcc|pih
 lu3|cas|María Luisa Caridad Igelmo|M.ª Luisa|n. 1924|1925||Hermana gemela de María Pilar. Nacieron en Castellón en septiembre de 1924.|mÑ|jcc|pih
-es3||Esther Caridad Igelmo|Esther||1926|Manuel Botet Granados||me|jcc|pih
+es3||Esther Caridad Igelmo|Esther||1926|Manuel Botet Granado||mÑe|jcc|pih
 me3||Mercedes Caridad Igelmo|Mercedes||1927|||m|jcc|pih`;
 for(const l of GENTE.split('\n')){const[id,w,name,lab,yrs,y,sp,note,src,f,m]=l.split('|');if(P[id])throw Error('id repetido '+id);P[id]={id,p:'',name,lab,yrs,y:+y,sp,note,src,k:[],anc:1,o:true};if(w)PB[id]=w;if(f||m)ANC[id]=[f||'',m||'']}
 // primos y sus hijos: solo el nombre y el parentesco.  id|nombre|pareja|de quién
