@@ -35,7 +35,7 @@ const HIST=[
 {f:'un6',c:'El Universo, 24 de abril de 1916'},
 'Un año después nace en Madrid el primer hijo, que se llama como su padre.[[un7]] En diciembre de 1917 José María ya es ingeniero del Estado.']},
 {k:'Murcia y Castellón · 1918–1928',t:'De provincia en provincia',b:[
-'Trabaja en el catastro, midiendo fincas para Hacienda. Primero en Murcia, donde nace Antonio. Después en Castellón, donde nacen Manuel en 1920 y Pilar en 1924.',
+'Trabaja en el catastro, midiendo fincas para Hacienda. Primero en Murcia, donde nace Antonio. Después en Castellón, donde nacen Manuel en 1920 y las gemelas, Pilar y María Luisa, en 1924.',
 'Allí pasan casi nueve años. Cuando en agosto de 1928 lo nombran jefe en Soria, el Heraldo de Castellón escribe que ya lo tenían por uno más del pueblo.']},
 {k:'Soria · febrero de 1930',t:'La carta',b:[
 'A finales de enero de 1930 cae la dictadura de Primo de Rivera. José María se sienta a escribir. La carta va al presidente en Castellón de la Unión Patriótica, el partido del régimen, y pide que la publiquen.[[crt]]',
@@ -57,6 +57,6 @@ const HIST=[
 {f:'esq',c:'La Voz de Albacete, 31 de mayo de 1957'},
 'Petra vivió once años más. Murió el último día de 1968.']},
 {k:'Valencia · hoy',t:'Los Fagoaga Caridad',b:[
-'María Pilar Caridad Igelmo, la quinta de los ocho, se casó con Enrique Fagoaga Cánovas, médico anestesista en Valencia. Tuvieron cinco hijos: María Pilar, Enrique, Rafael, María José y Javier. Ella murió en 2016.',
+'María Pilar Caridad Igelmo, la quinta de los ocho y gemela de María Luisa, se casó con Enrique Fagoaga Cánovas, médico anestesista en Valencia. Tuvieron cinco hijos: María Pilar, Enrique, Rafael, María José y Javier. Ella murió en 2016.',
 'Enrique tiene a Quique y a Carlos. Rafael, a Paula y a Marta. María José, a Vicent. Javier, a Rocío, a Javier y a Álvaro.',
 'Y ya hay otra generación. Quique y Pau, hijos de Quique. Laia y Vera, de Marta. Valeria, Carlota y Gonzalo, de Rocío. Javier y Bosco, de Javier.']}];

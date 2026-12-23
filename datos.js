@@ -55,7 +55,7 @@ A:['Gaceta de Madrid, enero de 1840, núm. 1883, p. 3',BO+'1840/1883/A00003-0000
 8:['Diego Muñoz-Cobo, Baños de la Encina, calle Santísima Trinidad','https://diegomunozcobo.blogspot.com/2008/08/calle-santisima-trinidad-desde-la-calle.html'],
 0:['Ayuntamiento de Baños de la Encina, historia del pueblo','https://www.banosdelaencina.es/historia-de-banos-de-la-encina/'],
 Y:['El Cotanillo, tabernas y mesones de Baños de la Encina','https://elcotanillo.blogspot.com/'],
-Ñ:['Lista y recuerdos de la familia',''],
+Ñ:['Lista, recuerdos y mensajes de la familia',''],
 á:['Testamento de Antonio Caridad y Belinchón, Jaén, 20 de agosto de 1862. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGS-DQQZ-X'],
 é:['Matrimonio de Antonio Alcázar y Tremedal del Corral, Linares, 11 de julio de 1863. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33SQ-GPXM-Z5J'],
 í:['Nacimiento de Manuela Alcázar Corral, Linares, 1 de enero de 1870. FamilySearch','https://www.familysearch.org/ark:/61903/3:1:33SQ-GPXH-HJR'],
@@ -72,7 +72,7 @@ const PL={ant:['Antequera','Málaga',37.019,-4.561],lin:['Linares','Jaén',38.09
 const P={},ANC={},PB={},PD={},FACT=[];
 // id|lugar de nacimiento|nombre|corto|años|orden|pareja|nota|fuentes|padre|madre   (? = enlace sin documento)
 const GENTE=`efv||Enrique Fagoaga Cánovas|Enrique F. Cánovas||1924|María Pilar Caridad Igelmo|Médico anestesista en Valencia. La esquela de su suegro, en 1957, lo nombra entre los yernos. Sus antepasados están en el otro archivo de la familia.|me||
-mpc|cas|María Pilar Caridad Igelmo|M.ª Pilar Caridad|1924–2016|1924|Enrique Fagoaga Cánovas|La abuela. Nació el 26 de septiembre de 1924, cuando su padre medía fincas para el catastro en Castellón. Fue la quinta de ocho hermanos.|me|jcc|pih
+mpc|cas|María Pilar Caridad Igelmo|M.ª Pilar Caridad|1924–2016|1924|Enrique Fagoaga Cánovas|La abuela. Nació el 26 de septiembre de 1924, cuando su padre medía fincas para el catastro en Castellón. Fue la quinta de ocho hermanos, y gemela de María Luisa.|me|jcc|pih
 jcc|lag|José María Caridad Corral|José M.ª Caridad Corral|1892–1957|1892|Petra Igelmo Herrero|Ingeniero agrónomo. Nació en La Guardia, en Jaén, el 13 de junio de 1892. Trabajó en Murcia, Castellón, Soria, Teruel y Albacete, y tuvo ocho hijos. En 1930 publicó una carta contra el partido de la dictadura. En 1938 la República lo expulsó del cuerpo y en 1939 volvía a ser jefe en Teruel. Murió en Valencia el 21 de mayo de 1957. Sus dos apellidos, Caridad y Corral, son los de su madre. Es lo que se hacía cuando no constaba el padre, que era el sacerdote José María de Rus. La familia recuerda que no le pusieron el suyo por una cuestión de herencia.|mÑc4envrsfqQUM|jmc?|adc
 pih|vdu|Petra Igelmo Herrero|Petra Igelmo|1890–1968|1890|José María Caridad Corral|Nació en Villota del Duque el 27 de junio de 1890 (?). En abril de 1916 el párroco del pueblo pidió su mano para un estudiante de ingeniero. Tuvo ocho hijos en cuatro ciudades. Su madre murió siendo ella pequeña, y se crió con su tía Bernarda y el marido de esta, Carlos March. Murió el 31 de diciembre de 1968.|mÑUen|pis|jhg
 jmc|rus|José María de Rus Aranda|José M.ª de Rus|1857–1923|1857||Sacerdote, y padre de José María Caridad Corral. Él y Adela nunca vivieron juntos, y en la familia quedó como un secreto. Había nacido en Rus y llegó a Linares de niño. Hacia 1877 lo llamaron para soldado, y fue su padre quien se presentó por él. En 1881 ya era sacerdote y vivía con sus padres en la calle del Pontón. En 1896 seguía en Linares con su madre. Murió el 21 de agosto de 1923.|m29tÑó|gic|qui
@@ -135,10 +135,10 @@ ma4||Juan José|Juan José||1937|||m||mai
 ma5||Mercedes|Mercedes||1938|||m||mai
 ma6||Chari|Chari||1939|||m||mai
 jm3|mad|José María Caridad Igelmo|José M.ª|1917–1977|1917|M.ª Teresa Ocerín, que murió en Madrid el 31 de marzo de 1976 (?)|Nació en Madrid el 5 de junio de 1917 (?). Cuatro días después la prensa anunciaba que la mujer de José María Caridad y Corral había tenido un niño. Fue ingeniero agrónomo como su padre. Trabajó en el Servicio del Tabaco y dio clase en Sevilla. En mayo de 1957, el mes en que murió su padre, ganó con Enrique Alcaraz un premio nacional de investigación. Murió el 24 de julio de 1977 (?).|mVRSFe|jcc|pih
-an3|mur|Antonio Caridad Igelmo|Antonio|1918–1974|1918|Carmen Monforte|Nació en Murcia el 1 de noviembre de 1918 (?) y murió en Valencia el 27 de diciembre de 1974 (?).|me|jcc|pih
-ma3|cas|Manuel Caridad Igelmo|Manuel|1920–1987|1920|M.ª Teresa Moragón o Moregón|Nació en Castellón el 21 de enero de 1920 (?) y murió en Zaragoza el 23 de julio de 1987 (?). Un Manuel Caridad Igelmo aprobó en 1956 el examen de habilitado de clases pasivas.|mXe|jcc|pih
+an3|mur|Antonio Caridad Igelmo|Antonio|1918–1974|1918|Carmen Monforte (1920–2004)|Nació en Murcia el 1 de noviembre de 1918 (?) y murió en Valencia el 27 de diciembre de 1974 (?).|mÑe|jcc|pih
+ma3|cas|Manuel Caridad Igelmo|Manuel|1920–1987|1920|M.ª Teresa Moragón o Moregón|Nació en Castellón el 2 de enero de 1920 y murió en Zaragoza el 23 de julio de 1987 (?). Un Manuel Caridad Igelmo aprobó en 1956 el examen de habilitado de clases pasivas.|mÑXe|jcc|pih
 cr3||Carmen Caridad Igelmo|Carmen||1922|Martín Polo Marín (?), que murió en Valencia el 10 de marzo de 1970||m|jcc|pih
-lu3||María Luisa Caridad Igelmo|M.ª Luisa||1925|||m|jcc|pih
+lu3|cas|María Luisa Caridad Igelmo|M.ª Luisa|n. 1924|1925||Hermana gemela de María Pilar. Nacieron en Castellón en septiembre de 1924.|mÑ|jcc|pih
 es3||Esther Caridad Igelmo|Esther||1926|Manuel Botet Granados||me|jcc|pih
 me3||Mercedes Caridad Igelmo|Mercedes||1927|||m|jcc|pih`;
 for(const l of GENTE.split('\n')){const[id,w,name,lab,yrs,y,sp,note,src,f,m]=l.split('|');if(P[id])throw Error('id repetido '+id);P[id]={id,p:'',name,lab,yrs,y:+y,sp,note,src,k:[],anc:1,o:true};if(w)PB[id]=w;if(f||m)ANC[id]=[f||'',m||'']}
@@ -146,8 +146,8 @@ for(const l of GENTE.split('\n')){const[id,w,name,lab,yrs,y,sp,note,src,f,m]=l.s
 const PRIMOS=`p01|José M.ª|Rosi|jm3
 p02|M.ª Teresa|Ignacio|jm3
 p03|Antonio|Amelia|an3
-p04|Juan Manuel||an3
-p05|Augusto||an3
+p04|Juan Manuel|Virtudes Llobet|an3
+p05|Augusto|Carmen Montalvo|an3
 p06|Pedro|Antonia|an3
 p07|M.ª Teresa|Antonio|ma3
 p08|M.ª Luisa|Javier|ma3
@@ -157,7 +157,7 @@ p11|M.ª Carmen|José|cr3
 p12|M.ª Pilar|Emilio|cr3
 p13|Clemente|Margarita|es3
 p14|Esther|Carlos|es3
-p15|José M.ª|Pepa Matas (?)|es3
+p15|José M.ª|Pepa Latre|es3
 p16|M.ª José|Vicente (?)|es3
 p17|Manuel||es3
 n01|Daniel||p01
@@ -166,16 +166,30 @@ n03|Paloma||p02
 n04|Nacho||p02
 n05|Antonio||p03
 n06|Javier||p03
+n30|Joan||p04
 n07|Mar||p06
 n08|Pau||p06
 n09|Antonio||p07
-n10|José Luis||p07
+n10|José María||p07
 n11|Ignacio||p07
+n31|María||p07
 n12|Javier||p08
-n13|José Luis||p08
+n13|José María||p08
 n14|M.ª Teresa||p08
+n32|Álvaro||p08
+n33|Santiago||p08
+n34|Carmen||p08
+n35|Pilar||p08
+n36|José Manuel||p09
+n37|Carlos||p09
+n38|Pablo||p09
+n39|Miguel||p09
+n40|Juan||p09
+n41|Andrés||p09
+n42|Mercedes||p09
 n15|María||p10
 n16|Mercedes||p10
+n43|Ignacio||p10
 n17|M.ª Carmen||p11
 n18|M.ª José||p11
 n19|M.ª Pilar||p11
@@ -187,9 +201,9 @@ n24|Laura||p13
 n25|Fernando||p14
 n26|Manuel||p14
 n27|Ana||p15
-n28|José||p15
+n28|Sara||p15
 n29|Celia||p15`;
-PRIMOS.split('\n').forEach((l,i)=>{const[id,name,sp,p]=l.split('|');if(P[id])throw Error('id repetido '+id);P[id]={id,p:'',name,lab:name,yrs:'',y:2000+i,sp,note:'',src:'m',k:[],anc:1,o:true};ANC[id]=[p,'']});
+PRIMOS.split('\n').forEach((l,i)=>{const[id,name,sp,p]=l.split('|');if(P[id])throw Error('id repetido '+id);P[id]={id,p:'',name,lab:name,yrs:'',y:2000+i,sp,note:'',src:/^(p0[4579]|p08|p10|p15|n(09|1[0-6]|2[789]|3|4))/.test(id)?'mÑ':'m',k:[],anc:1,o:true};ANC[id]=[p,'']});
 // Los Caridad de Linares (l, antepasados) y los Álvarez Caridad (v, sin enlace conocido).  id|nombre|corto|años|orden|pareja|nota|padre|madre
 const LINARES=`l01|Alonso Caridad|Alonso Caridad|vivía en 1615|1548|María San Blas Caridad|El más antiguo de la familia que se conoce. Nació hacia 1548.||
 l26|María San Blas Caridad|María San Blas|n. hacia 1550|1550|Alonso Caridad||||
@@ -245,7 +259,7 @@ jcc|1950|5 ene 1950|Asciende a ingeniero jefe de primera|alb||
 jcc|1957|21 may 1957|Muere|val|El funeral de Albacete fue diez días después, en los franciscanos.|esq
 pih|1890|27 jun 1890 (?)|Nace|vdu||
 pih|1968|31 dic 1968|Muere|val||
-mpc|1924|26 sep 1924|Nace|cas||
+mpc|1924|26 sep 1924|Nace|cas|Con su hermana gemela, María Luisa.|
 mpc|2016|2016|Muere|||
 jmc|1857|1857|Nace|rus||
 jmc|1881|29 oct 1881|Ya es sacerdote|lin|Vive con sus padres en la calle del Pontón.|r81
@@ -293,7 +307,7 @@ jm3|1957|11 may 1957|Premio nacional de investigación agraria|sev|Por un estudi
 jm3|1977|24 jul 1977 (?)|Muere|||
 an3|1918|1 nov 1918 (?)|Nace|mur||
 an3|1974|27 dic 1974 (?)|Muere|val||
-ma3|1920|21 ene 1920 (?)|Nace|cas||
+ma3|1920|2 ene 1920|Nace|cas||
 ma3|1987|23 jul 1987 (?)|Muere|zar||
 l08|1718|1718|Vive en la calle Chimeneas|lin||
 l09|1763|1763|Se casa con Juana Banegas|lin||

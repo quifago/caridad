@@ -48,7 +48,7 @@ const TALES=[
 {y:1910,t:'Los Igelmo se van a Madrid',x:'José, el mayor del herrero, saca el bachillerato. Cinco años después estudia allí su hermano Bernardino, que será dominico.',p:['jig','bno'],doc:'log'},
 {y:1916,t:'La mano de Petra',x:'El párroco de Villota del Duque la pide en nombre de un estudiante de ingeniero.',p:['jcc','pih'],doc:'un6'},
 {y:1917,t:'Primer hijo y título',x:'En junio nace José María. En diciembre el padre entra en el cuerpo de ingenieros agrónomos.',p:['jm3','jcc'],doc:'un7'},
-{y:1924,t:'Nace Pilar',x:'En Castellón, el 26 de septiembre. Es la quinta de ocho.',p:['mpc']},
+{y:1924,t:'Nacen Pilar y María Luisa',x:'Son gemelas. Nacen en Castellón el 26 de septiembre, y con ellas ya son seis hermanos.',p:['mpc','lu3']},
 {y:1930,t:'La carta',x:'José María rompe en público con el partido de la dictadura. Ese otoño llega a Teruel como jefe.',p:['jcc'],doc:'crt'},
 {y:1932,t:'Las remolachas salen en el ABC',x:'La granja que dirige se hace famosa. Ese mes le reconocen la ayuda por familia numerosa.',p:['jcc','pih'],doc:'tur'},
 {y:1937,t:'Las fincas de Linares',x:'La República expropia las tierras de una Adelaida Caridad. Es el nombre de la madre de José María, que había heredado de su padre olivares allí.',p:['adc'],doc:'exp'},
