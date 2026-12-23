@@ -1,0 +1,2 @@
+// Los cinco hermanos Fagoaga Caridad: solo nombre y parentesco
+for(const[id,n,l,sp]of[['ca1','María Pilar Fagoaga Caridad','M.ª Pilar','Vicente José Sanchis'],['ca2','Enrique Fagoaga Caridad','Enrique','Eugenia'],['ca3','Rafael Fagoaga Caridad','Rafael','Mercedes'],['ca4','María José Fagoaga Caridad','M.ª José','Vicente'],['ca5','Javier Fagoaga Caridad','Javier','Begoña']]){if(P[id])throw Error('id repetido '+id);P[id]={id,p:'efv',name:n,lab:l,yrs:'',y:1950+ +id[2],sp,note:'',src:'m',k:[],anc:1,o:true}}
