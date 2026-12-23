@@ -158,7 +158,7 @@ p12|M.ª Pilar|Emilio|cr3
 p13|Clemente|Margarita|es3
 p14|Esther|Carlos|es3
 p15|José M.ª|Pepa Latre|es3
-p16|M.ª José|Vicente Díaz Sánchez|es3
+p16|M.ª José|Vicente (?)|es3
 p17|Manuel||es3
 n01|Daniel||p01
 n02|Lorena||p01
@@ -203,7 +203,7 @@ n26|Manuel||p14
 n27|Ana||p15
 n28|Sara||p15
 n29|Celia||p15`;
-PRIMOS.split('\n').forEach((l,i)=>{const[id,name,sp,p]=l.split('|');if(P[id])throw Error('id repetido '+id);P[id]={id,p:'',name,lab:name,yrs:'',y:2000+i,sp,note:'',src:/^(p0[4579]|p08|p10|p1[56]|n(09|1[0-6]|2[789]|3|4))/.test(id)?'mÑ':'m',k:[],anc:1,o:true};ANC[id]=[p,'']});
+PRIMOS.split('\n').forEach((l,i)=>{const[id,name,sp,p]=l.split('|');if(P[id])throw Error('id repetido '+id);P[id]={id,p:'',name,lab:name,yrs:'',y:2000+i,sp,note:'',src:/^(p0[4579]|p08|p10|p15|n(09|1[0-6]|2[789]|3|4))/.test(id)?'mÑ':'m',k:[],anc:1,o:true};ANC[id]=[p,'']});
 // Los Caridad de Linares (l, antepasados) y los Álvarez Caridad (v, sin enlace conocido).  id|nombre|corto|años|orden|pareja|nota|padre|madre
 const LINARES=`l01|Alonso Caridad|Alonso Caridad|vivía en 1615|1548|María San Blas Caridad|El más antiguo de la familia que se conoce. Nació hacia 1548.||
 l26|María San Blas Caridad|María San Blas|n. hacia 1550|1550|Alonso Caridad||||
